@@ -1,7 +1,7 @@
 # Homebrew cask for bananaShell.
 cask "bananashell" do
-  version "0.6.0"
-  sha256 "0d1328f2c269ca11f0c7a24142a4d9fac0edc064e57dc8d57807fffed1e4bf46"
+  version "0.7.0"
+  sha256 "6f40280d0ce660ab751c7a5c63af437fff79f6a55550a9a69035ed93a43c3b44"
 
   url "https://github.com/howon-kim/bananaShell/releases/download/v#{version}/bananaShell-#{version}.dmg"
   name "bananaShell"
